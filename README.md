@@ -1,6 +1,6 @@
 # Student Management System
 
-C program designed to manage student records and courses, developed for Daffodil International University (DIU) lab coursework.
+Simple C program designed to manage student records and courses, developed for Daffodil International University (DIU) lab coursework.
 
 ## Features
 
