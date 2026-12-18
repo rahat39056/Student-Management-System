@@ -14,4 +14,4 @@ C program designed to manage student records and courses, developed for Daffodil
 ## How to Run
 
 1. Open `STUDENT MANAGEMENT SYSTEM.c` in Code::Blocks or Visual Studio Code[cite: 2].
-2. Compile and run the program using a GCC compiler[cite: 2].
+2. Compile and run the program using a GCC compiler.
